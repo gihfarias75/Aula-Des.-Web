@@ -1,0 +1,25 @@
+1 - Criar a pasta aula01
+2 - Criar a pasta assets
+3 - Criar arquivo index.html
+4 - Abrir navegador 
+5 - Estruturar o index
+6 - Trabalhar com css
+
+------------------------------------- inicialização do html
+
+<!DOCTYPE html> ---- tipo de documento: html
+<html lang="pt-BR"> ---- idioma da página
+
+<head> ----- cabeçalho (não vemos)
+    <meta charset="UTF-8"> -------navegador interpretar caracteres especiais/acentos
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> ------- especificando pro navegador que o projeto tem a largura máxima do monitor
+    <title>Página 01 da Gih</title> -------- Título da página/guia
+</head>
+
+
+<body> ------- corpo/layout do site
+    <H1>Aula 01 </H1>
+    <h3>professor: Natã - Desenvolvimento Web</h3>
+    
+</body>
+</html>
